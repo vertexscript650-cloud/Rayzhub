@@ -1,0 +1,597 @@
+-- This file was generated at discord.gg/syncrypt
+
+local Players = game:GetService("Players")
+local TweenService = game:GetService("TweenService")
+local UserInputService = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+local PlayerGui = Players.LocalPlayer:WaitForChild("PlayerGui")
+local v6 = UserInputService.TouchEnabled and not UserInputService.MouseEnabled
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Name = "RayzHub TRADE CONTROLLER"
+ScreenGui.ResetOnSpawn = false
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+ScreenGui.DisplayOrder = 999999
+ScreenGui.IgnoreGuiInset = true
+if not pcall(function()
+    ScreenGui.Parent = PlayerGui
+end) then
+    ScreenGui.Parent = game:GetService("CoreGui")
+end
+local v8 = v6
+if v8 then
+    v8 = UDim2.new(0, 300, 0, 370)
+end
+if not v8 then
+    v8 = UDim2.new(0, 340, 0, 400)
+end
+local uDim2 = UDim2.new(0.5, not v6 and -170 or -150, 0.5, not v6 and -200 or -185)
+local Frame = Instance.new("Frame")
+Frame.Name = "MainFrame"
+Frame.Size = UDim2.new(0, 0, 0, 0)
+Frame.Position = uDim2
+Frame.BackgroundColor3 = Color3.fromRGB(25, 5, 8)
+Frame.BackgroundTransparency = 0.1
+Frame.BorderSizePixel = 0
+Frame.ClipsDescendants = true
+Frame.Parent = ScreenGui
+local UICorner = Instance.new("UICorner")
+UICorner.CornerRadius = UDim.new(0, 18)
+UICorner.Parent = Frame
+local UIStroke = Instance.new("UIStroke")
+UIStroke.Color = Color3.fromRGB(220, 40, 50)
+UIStroke.Transparency = 0.3
+UIStroke.Thickness = 1.5
+UIStroke.Parent = Frame
+local UIGradient = Instance.new("UIGradient")
+UIGradient.Color = ColorSequence.new({
+	ColorSequenceKeypoint.new(0, Color3.fromRGB(45, 8, 12)),
+	ColorSequenceKeypoint.new(0.5, Color3.fromRGB(30, 5, 8)),
+	ColorSequenceKeypoint.new(1, Color3.fromRGB(55, 12, 16))
+})
+UIGradient.Rotation = 135
+UIGradient.Parent = Frame
+local Frame2 = Instance.new("Frame")
+Frame2.Size = UDim2.new(1, 0, 0, 3)
+Frame2.Position = UDim2.new(0, 0, 0, 0)
+Frame2.BackgroundColor3 = Color3.fromRGB(255, 40, 55)
+Frame2.BorderSizePixel = 0
+Frame2.ZIndex = 5
+Frame2.Parent = Frame
+local UIGradient2 = Instance.new("UIGradient")
+UIGradient2.Color = ColorSequence.new({
+	ColorSequenceKeypoint.new(0, Color3.fromRGB(180, 20, 30)),
+	ColorSequenceKeypoint.new(0.5, Color3.fromRGB(255, 60, 75)),
+	ColorSequenceKeypoint.new(1, Color3.fromRGB(180, 20, 30))
+})
+UIGradient2.Parent = Frame2
+local Frame3 = Instance.new("Frame")
+Frame3.Name = "TopBar"
+Frame3.Size = UDim2.new(1, 0, 0, 55)
+Frame3.Position = UDim2.new(0, 0, 0, 3)
+Frame3.BackgroundTransparency = 1
+Frame3.ZIndex = 3
+Frame3.Parent = Frame
+local Frame4 = Instance.new("Frame")
+Frame4.Size = UDim2.new(0, 36, 0, 36)
+Frame4.Position = UDim2.new(0, 14, 0.5, -18)
+Frame4.BackgroundColor3 = Color3.fromRGB(180, 30, 40)
+Frame4.BorderSizePixel = 0
+Frame4.ZIndex = 4
+Frame4.Parent = Frame3
+local UICorner2 = Instance.new("UICorner")
+UICorner2.CornerRadius = UDim.new(0, 8)
+UICorner2.Parent = Frame4
+local UIGradient3 = Instance.new("UIGradient")
+UIGradient3.Color = ColorSequence.new({
+	ColorSequenceKeypoint.new(0, Color3.fromRGB(255, 50, 65)),
+	ColorSequenceKeypoint.new(1, Color3.fromRGB(140, 20, 30))
+})
+UIGradient3.Rotation = 135
+UIGradient3.Parent = Frame4
+local TextLabel = Instance.new("TextLabel")
+TextLabel.Size = UDim2.new(1, 0, 1, 0)
+TextLabel.BackgroundTransparency = 1
+TextLabel.Text = "X"
+TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.TextScaled = true
+TextLabel.Font = Enum.Font.GothamBold
+TextLabel.ZIndex = 5
+TextLabel.Parent = Frame4
+local TextLabel2 = Instance.new("TextLabel")
+TextLabel2.Size = UDim2.new(0, 120, 0, 22)
+TextLabel2.Position = UDim2.new(0, 58, 0, 8)
+TextLabel2.BackgroundTransparency = 1
+TextLabel2.Text = "RayzHub TRADE CONTROLLER"
+TextLabel2.TextColor3 = Color3.fromRGB(255, 140, 150)
+TextLabel2.TextScaled = false
+TextLabel2.TextSize = not v6 and 15 or 14
+TextLabel2.Font = Enum.Font.GothamBold
+TextLabel2.TextXAlignment = Enum.TextXAlignment.Left
+TextLabel2.ZIndex = 4
+TextLabel2.Parent = Frame3
+local UIGradient4 = Instance.new("UIGradient")
+UIGradient4.Color = ColorSequence.new({
+	ColorSequenceKeypoint.new(0, Color3.fromRGB(180, 220, 255)),
+	ColorSequenceKeypoint.new(1, Color3.fromRGB(60, 130, 255))
+})
+UIGradient4.Parent = TextLabel2
+local TextLabel3 = Instance.new("TextLabel")
+TextLabel3.Size = UDim2.new(0, 170, 0, 16)
+TextLabel3.Position = UDim2.new(0, 58, 0, 30)
+TextLabel3.BackgroundTransparency = 1
+TextLabel3.Text = "TRADE SCAM/FREEZE TRADE"
+TextLabel3.TextColor3 = Color3.fromRGB(200, 80, 90)
+TextLabel3.TextScaled = false
+TextLabel3.TextSize = not v6 and 11 or 10
+TextLabel3.Font = Enum.Font.Gotham
+TextLabel3.TextXAlignment = Enum.TextXAlignment.Left
+TextLabel3.ZIndex = 4
+TextLabel3.Parent = Frame3
+local TextButton = Instance.new("TextButton")
+TextButton.Size = UDim2.new(0, 28, 0, 28)
+TextButton.Position = UDim2.new(1, -42, 0.5, -14)
+TextButton.BackgroundColor3 = Color3.fromRGB(80, 20, 25)
+TextButton.Text = "âˆ’"
+TextButton.TextColor3 = Color3.fromRGB(255, 140, 150)
+TextButton.TextSize = 16
+TextButton.Font = Enum.Font.GothamBold
+TextButton.BorderSizePixel = 0
+TextButton.ZIndex = 6
+TextButton.Parent = Frame3
+local UICorner3 = Instance.new("UICorner")
+UICorner3.CornerRadius = UDim.new(0, 7)
+UICorner3.Parent = TextButton
+local Frame5 = Instance.new("Frame")
+Frame5.Size = UDim2.new(1, -28, 0, 1)
+Frame5.Position = UDim2.new(0, 14, 0, 58)
+Frame5.BackgroundColor3 = Color3.fromRGB(40, 100, 200)
+Frame5.BackgroundTransparency = 0.5
+Frame5.BorderSizePixel = 0
+Frame5.Parent = Frame
+local UIGradient5 = Instance.new("UIGradient")
+UIGradient5.Color = ColorSequence.new({
+	ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)),
+	ColorSequenceKeypoint.new(0.3, Color3.fromRGB(255, 50, 65)),
+	ColorSequenceKeypoint.new(0.7, Color3.fromRGB(255, 50, 65)),
+	ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0))
+})
+UIGradient5.Parent = Frame5
+local Frame6 = Instance.new("Frame")
+Frame6.Name = "Content"
+Frame6.Size = UDim2.new(1, 0, 1, -60)
+Frame6.Position = UDim2.new(0, 0, 0, 60)
+Frame6.BackgroundTransparency = 1
+Frame6.Parent = Frame
+local UIListLayout = Instance.new("UIListLayout")
+UIListLayout.Padding = UDim.new(0, 10)
+UIListLayout.HorizontalAlignment = Enum.HorizontalAlignment.Center
+UIListLayout.VerticalAlignment = Enum.VerticalAlignment.Top
+UIListLayout.SortOrder = Enum.SortOrder.LayoutOrder
+UIListLayout.Parent = Frame6
+local UIPadding = Instance.new("UIPadding")
+UIPadding.PaddingTop = UDim.new(0, 14)
+UIPadding.PaddingLeft = UDim.new(0, 14)
+UIPadding.PaddingRight = UDim.new(0, 14)
+UIPadding.Parent = Frame6
+local function v31(p1, p2, p3)
+    local v50 = not v6 and 58 or 52
+    local Frame7 = Instance.new("Frame")
+
+    Frame7.Name = p1 .. "Container"
+    Frame7.Size = UDim2.new(1, 0, 0, v50)
+    Frame7.BackgroundColor3 = Color3.fromRGB(40, 8, 12)
+    Frame7.BackgroundTransparency = 0.2
+    Frame7.BorderSizePixel = 0
+    Frame7.LayoutOrder = p3
+    Frame7.Parent = Frame6
+
+    local UICorner4 = Instance.new("UICorner")
+
+    UICorner4.CornerRadius = UDim.new(0, 12)
+    UICorner4.Parent = Frame7
+
+    local UIStroke2 = Instance.new("UIStroke")
+
+    UIStroke2.Color = Color3.fromRGB(180, 40, 50)
+    UIStroke2.Transparency = 0.6
+    UIStroke2.Thickness = 1
+    UIStroke2.Parent = Frame7
+
+    local UIGradient6 = Instance.new("UIGradient")
+
+    UIGradient6.Color = ColorSequence.new({
+		ColorSequenceKeypoint.new(0, Color3.fromRGB(60, 15, 20)),
+		ColorSequenceKeypoint.new(1, Color3.fromRGB(8, 15, 35))
+	})
+    UIGradient6.Rotation = 135
+    UIGradient6.Parent = Frame7
+
+    local TextLabel4 = Instance.new("TextLabel")
+
+    TextLabel4.Size = UDim2.new(0, 32, 0, 32)
+    TextLabel4.Position = UDim2.new(0, 12, 0.5, -16)
+    TextLabel4.BackgroundColor3 = Color3.fromRGB(30, 70, 160)
+    TextLabel4.Text = p2
+    TextLabel4.TextColor3 = Color3.fromRGB(160, 200, 255)
+    TextLabel4.TextScaled = true
+    TextLabel4.Font = Enum.Font.GothamBold
+    TextLabel4.BorderSizePixel = 0
+    TextLabel4.ZIndex = 2
+    TextLabel4.Parent = Frame7
+
+    local UICorner5 = Instance.new("UICorner")
+
+    UICorner5.CornerRadius = UDim.new(0, 8)
+    UICorner5.Parent = TextLabel4
+
+    local TextLabel5 = Instance.new("TextLabel")
+
+    TextLabel5.Name = "ButtonName"
+    TextLabel5.Size = UDim2.new(1, -110, 0, 20)
+    TextLabel5.Position = UDim2.new(0, 54, 0.5, -14)
+    TextLabel5.BackgroundTransparency = 1
+    TextLabel5.Text = p1
+    TextLabel5.TextColor3 = Color3.fromRGB(200, 220, 255)
+    TextLabel5.TextScaled = false
+    TextLabel5.TextSize = not v6 and 13 or 12
+    TextLabel5.Font = Enum.Font.GothamBold
+    TextLabel5.TextXAlignment = Enum.TextXAlignment.Left
+    TextLabel5.ZIndex = 2
+    TextLabel5.Parent = Frame7
+
+    local TextLabel6 = Instance.new("TextLabel")
+
+    TextLabel6.Name = "StatusLabel"
+    TextLabel6.Size = UDim2.new(1, -110, 0, 14)
+    TextLabel6.Position = UDim2.new(0, 54, 0.5, 2)
+    TextLabel6.BackgroundTransparency = 1
+    TextLabel6.Text = "Inactive"
+    TextLabel6.TextColor3 = Color3.fromRGB(70, 110, 170)
+    TextLabel6.TextScaled = false
+    TextLabel6.TextSize = not v6 and 10 or 9
+    TextLabel6.Font = Enum.Font.Gotham
+    TextLabel6.TextXAlignment = Enum.TextXAlignment.Left
+    TextLabel6.ZIndex = 2
+    TextLabel6.Parent = Frame7
+
+    local Frame8 = Instance.new("Frame")
+
+    Frame8.Size = UDim2.new(0, 44, 0, 24)
+    Frame8.Position = UDim2.new(1, -56, 0.5, -12)
+    Frame8.BackgroundColor3 = Color3.fromRGB(60, 15, 20)
+    Frame8.BorderSizePixel = 0
+    Frame8.ZIndex = 2
+    Frame8.Parent = Frame7
+
+    local UICorner6 = Instance.new("UICorner")
+
+    UICorner6.CornerRadius = UDim.new(1, 0)
+    UICorner6.Parent = Frame8
+
+    local UIStroke3 = Instance.new("UIStroke")
+
+    UIStroke3.Color = Color3.fromRGB(150, 30, 40)
+    UIStroke3.Transparency = 0.3
+    UIStroke3.Thickness = 1
+    UIStroke3.Parent = Frame8
+
+    local Frame9 = Instance.new("Frame")
+
+    Frame9.Size = UDim2.new(0, 18, 0, 18)
+    Frame9.Position = UDim2.new(0, 3, 0.5, -9)
+    Frame9.BackgroundColor3 = Color3.fromRGB(220, 80, 90)
+    Frame9.BorderSizePixel = 0
+    Frame9.ZIndex = 3
+    Frame9.Parent = Frame8
+
+    local UICorner7 = Instance.new("UICorner")
+
+    UICorner7.CornerRadius = UDim.new(1, 0)
+    UICorner7.Parent = Frame9
+
+    local TextButton2 = Instance.new("TextButton")
+
+    TextButton2.Size = UDim2.new(1, 0, 1, 0)
+    TextButton2.BackgroundTransparency = 1
+    TextButton2.Text = ""
+    TextButton2.ZIndex = 4
+    TextButton2.Parent = Frame7
+
+    local u65 = false
+
+    local function v66(p4)
+        local v79 = p4
+
+        u65 = p4
+
+        if p4 then
+            v79 = UDim2.new(1, -21, 0.5, -9)
+        end
+
+        if not v79 then
+            v79 = UDim2.new(0, 3, 0.5, -9)
+        end
+
+        local v80 = p4
+
+        if p4 then
+            v80 = Color3.fromRGB(40, 100, 200)
+        end
+
+        if not v80 then
+            v80 = Color3.fromRGB(60, 15, 20)
+        end
+
+        local v81 = p4
+
+        if p4 then
+            v81 = Color3.fromRGB(255, 120, 130)
+        end
+
+        if not v81 then
+            v81 = Color3.fromRGB(220, 80, 90)
+        end
+
+        local v82 = p4
+
+        if p4 then
+            v82 = Color3.fromRGB(255, 60, 75)
+        end
+
+        if not v82 then
+            v82 = Color3.fromRGB(150, 30, 40)
+        end
+
+        local v83 = p4
+
+        if p4 then
+            v83 = Color3.fromRGB(255, 60, 75)
+        end
+
+        if not v83 then
+            v83 = Color3.fromRGB(180, 40, 50)
+        end
+
+        local v84 = not p4 and 0.6 or 0.2
+        local v85 = p4
+
+        if p4 then
+            v85 = "Active"
+        end
+
+        local v86 = v85 or "Inactive"
+        local v87 = p4
+
+        if p4 then
+            v87 = Color3.fromRGB(255, 140, 150)
+        end
+
+        if not v87 then
+            v87 = Color3.fromRGB(70, 110, 170)
+        end
+
+        local v88 = p4
+
+        if p4 then
+            v88 = Color3.fromRGB(40, 100, 200)
+        end
+
+        if not v88 then
+            v88 = Color3.fromRGB(30, 70, 160)
+        end
+
+        TweenService:Create(Frame9, TweenInfo.new(0.25, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {
+			Position = v79,
+			BackgroundColor3 = v81
+		}):Play()
+        TweenService:Create(Frame8, TweenInfo.new(0.25, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+			BackgroundColor3 = v80
+		}):Play()
+        TweenService:Create(UIStroke3, TweenInfo.new(0.2), {
+			Color = v82
+		}):Play()
+        TweenService:Create(UIStroke2, TweenInfo.new(0.2), {
+			Color = v83,
+			Transparency = v84
+		}):Play()
+        TweenService:Create(TextLabel4, TweenInfo.new(0.2), {
+			BackgroundColor3 = v88
+		}):Play()
+        TextLabel6.Text = v86
+        TweenService:Create(TextLabel6, TweenInfo.new(0.2), {
+			TextColor3 = v87
+		}):Play()
+
+        local tween = TweenService:Create(Frame7, TweenInfo.new(0.08, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+			BackgroundTransparency = 0
+		})
+
+        tween:Play()
+        tween.Completed:Connect(function()
+            TweenService:Create(Frame7, TweenInfo.new(0.15, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), {
+				BackgroundTransparency = 0.2
+			}):Play()
+        end)
+
+        if p4 then
+            local Frame10 = Instance.new("Frame")
+
+            Frame10.Size = UDim2.new(0, 0, 0, 0)
+            Frame10.Position = UDim2.new(0.5, 0, 0.5, 0)
+            Frame10.BackgroundColor3 = Color3.fromRGB(255, 50, 65)
+            Frame10.BackgroundTransparency = 0.5
+            Frame10.BorderSizePixel = 0
+            Frame10.ZIndex = 5
+            Frame10.ClipsDescendants = false
+            Frame10.Parent = Frame7
+
+            local UICorner8 = Instance.new("UICorner")
+
+            UICorner8.CornerRadius = UDim.new(1, 0)
+            UICorner8.Parent = Frame10
+
+            local v92 = TweenService
+            local tweenInfo = TweenInfo.new(0.5, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+            local uDim2_2 = UDim2.new(0, 300, 0, 300)
+            local uDim2_3 = UDim2.new(0.5, -150, 0.5, -150)
+
+            v92:Create(Frame10, tweenInfo, {
+				Size = uDim2_2,
+				Position = uDim2_3,
+				BackgroundTransparency = 1
+			}):Play()
+            task.delay(0.5, function()
+                Frame10:Destroy()
+            end)
+        end
+
+        print("[Nexio] " .. p1 .. (not (" -> " .. p4) and "OFF" or "ON"))
+    end
+
+    TextButton2.MouseButton1Click:Connect(function()
+        v66(not u65)
+    end)
+    TextButton2.MouseEnter:Connect(function()
+        TweenService:Create(Frame7, TweenInfo.new(0.15), {
+			BackgroundTransparency = 0
+		}):Play()
+    end)
+    TextButton2.MouseLeave:Connect(function()
+        TweenService:Create(Frame7, TweenInfo.new(0.15), {
+			BackgroundTransparency = 0.2
+		}):Play()
+    end)
+end
+v31("Freeze Trade", "+", 1)
+v31("Auto Accept", "*", 2)
+v31("Force Give All Weapon", "$", 3)
+local Frame11 = Instance.new("Frame")
+Frame11.Size = UDim2.new(1, 0, 0, 50)
+Frame11.BackgroundTransparency = 1
+Frame11.LayoutOrder = 4
+Frame11.Parent = Frame6
+local TextLabel7 = Instance.new("TextLabel")
+TextLabel7.Size = UDim2.new(1, 0, 0, 16)
+TextLabel7.Position = UDim2.new(0, 0, 0, 4)
+TextLabel7.BackgroundTransparency = 1
+TextLabel7.Text = "Made By RayzHub Script"
+TextLabel7.TextColor3 = Color3.fromRGB(220, 80, 90)
+TextLabel7.TextScaled = false
+TextLabel7.TextSize = not v6 and 11 or 10
+TextLabel7.Font = Enum.Font.GothamBold
+TextLabel7.TextXAlignment = Enum.TextXAlignment.Center
+TextLabel7.Parent = Frame11
+local TextLabel8 = Instance.new("TextLabel")
+TextLabel8.Size = UDim2.new(1, 0, 0, 14)
+TextLabel8.Position = UDim2.new(0, 0, 0, 22)
+TextLabel8.BackgroundTransparency = 1
+TextLabel8.Text = "YT: RayzHub"
+TextLabel8.TextColor3 = Color3.fromRGB(50, 90, 160)
+TextLabel8.TextScaled = false
+TextLabel8.TextSize = not v6 and 10 or 9
+TextLabel8.Font = Enum.Font.Gotham
+TextLabel8.TextXAlignment = Enum.TextXAlignment.Center
+TextLabel8.Parent = Frame11
+local u35 = false
+local v36 = v8
+local uDim2_4 = UDim2.new(0, v36.X.Offset, 0, 58)
+local MouseButton1Click = TextButton.MouseButton1Click
+MouseButton1Click:Connect(function()
+    u35 = not u35
+
+    if u35 then
+        TextButton.Text = "+"
+        TweenService:Create(Frame, TweenInfo.new(0.35, Enum.EasingStyle.Back, Enum.EasingDirection.InOut), {
+			Size = uDim2_4
+		}):Play()
+
+        return
+    end
+
+    TextButton.Text = "âˆ’"
+    TweenService:Create(Frame, TweenInfo.new(0.35, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {
+		Size = v36
+	}):Play()
+end)
+local u41 = false
+local u40
+local u39
+local function v42()
+    u41 = false
+end
+Frame3.InputBegan:Connect(function(input)
+    local v71 = input.UserInputType == Enum.UserInputType.MouseButton1
+
+    if not v71 then
+        v71 = input.UserInputType == Enum.UserInputType.Touch
+    end
+
+    if v71 then
+        u41 = true
+        u40 = input.Position
+        u39 = Frame.Position
+    end
+end)
+UserInputService.InputChanged:Connect(function(input)
+    local v73 = input.UserInputType == Enum.UserInputType.MouseMovement
+
+    if not v73 then
+        v73 = input.UserInputType == Enum.UserInputType.Touch
+    end
+
+    if v73 and u41 then
+        local v74 = input.Position - u40
+
+        Frame.Position = UDim2.new(u39.X.Scale, u39.X.Offset + v74.X, u39.Y.Scale, u39.Y.Offset + v74.Y)
+    end
+end)
+UserInputService.InputEnded:Connect(function(input)
+    local v76 = input.UserInputType == Enum.UserInputType.MouseButton1
+
+    if not v76 then
+        v76 = input.UserInputType == Enum.UserInputType.Touch
+    end
+
+    if v76 then
+        v42()
+    end
+end)
+TweenService:Create(Frame, TweenInfo.new(0.5, Enum.EasingStyle.Back, Enum.EasingDirection.Out), {
+	Size = v36
+}):Play()
+local Frame12 = Instance.new("Frame")
+Frame12.Size = UDim2.new(0, 60, 1, 0)
+Frame12.Position = UDim2.new(-0.3, 0, 0, 0)
+Frame12.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame12.BackgroundTransparency = 0.92
+Frame12.BorderSizePixel = 0
+Frame12.ZIndex = 6
+Frame12.ClipsDescendants = false
+Frame12.Parent = Frame
+local UICorner9 = Instance.new("UICorner")
+UICorner9.CornerRadius = UDim.new(0, 18)
+UICorner9.Parent = Frame12
+local UIGradient7 = Instance.new("UIGradient")
+UIGradient7.Color = ColorSequence.new({
+	ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)),
+	ColorSequenceKeypoint.new(0.5, Color3.fromRGB(255, 255, 255)),
+	ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0))
+})
+UIGradient7.Rotation = 15
+UIGradient7.Parent = Frame12
+local function u46()
+    Frame12.Position = UDim2.new(-0.3, 0, 0, 0)
+
+    local tween = TweenService:Create(Frame12, TweenInfo.new(1.2, Enum.EasingStyle.Sine, Enum.EasingDirection.InOut), {
+		Position = UDim2.new(1.3, 0, 0, 0)
+	})
+
+    tween:Play()
+    tween.Completed:Connect(function()
+        task.delay(4, u46)
+    end)
+end
+task.delay(1, u46)
+RunService.Heartbeat:Connect(function()
+    UIStroke.Transparency = (math.sin(tick() * 1.5) + 1) / 2 * 0.4 + 0.2
+end)
